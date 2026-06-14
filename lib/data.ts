@@ -11,3 +11,4 @@ export const MOCK_SUBTITLES = [
   { start: 25.5, end: 28.0, text: "Now you can edit, style, and search subtitles." },
 ];
 // idk
+// recheck this
