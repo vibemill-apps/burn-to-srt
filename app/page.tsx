@@ -55,7 +55,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-gradient-to-b from-slate-50 to-white dark:from-slate-950 dark:to-slate-900">
-      <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-3xl px-5 py-8 sm:px-6 lg:px-8">
         {/* Header */}
         <header className="mb-8 text-center">
           <div className="flex items-center justify-center gap-2">
